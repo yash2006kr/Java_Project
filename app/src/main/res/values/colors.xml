@@ -1,0 +1,13 @@
+<resources>
+    <color name="primary">#1E40AF</color>
+    <color name="primary_dark">#1E3A8A</color>
+    <color name="accent">#0D9488</color>
+    <color name="bg_light">#F1F5F9</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="console_bg">#0F172A</color>
+    <color name="console_text">#E2E8F0</color>
+    <color name="badge_bg">#DBEAFE</color>
+</resources>
